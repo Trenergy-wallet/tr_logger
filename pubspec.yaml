@@ -1,6 +1,6 @@
 name: tr_logger
 description: Logger for Tron Energy Wallet
-version: 1.0.0
+version: 1.0.1
 homepage: https://tr.energy/
 publish_to: 'none'
 
